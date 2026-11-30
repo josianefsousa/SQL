@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="imagens/SQL.png" alt="Ícone SQL" height="110" />
+      
+  <img src="imagens/MySQL_Workbench.jpeg" alt="Ícone MySQL Workbench" height="110" />
+</p>
+
 # Curso de SQL — Anotações e Conceitos (`db_vendas`)
 
 Material de estudo e anotações do curso sobre SQL no MySQL Workbench, reunindo a criação da base `db_vendas` e explicações práticas de cada conceito.
