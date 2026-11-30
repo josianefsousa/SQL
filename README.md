@@ -4,9 +4,11 @@
   <img src="imagens/MySQL_Workbench.jpeg" alt="Ícone MySQL Workbench" height="110" />
 </p>
 
-# Curso de SQL — Anotações e Conceitos (`db_vendas`)
+# Jornada de Estudos em SQL com MySQL Workbench
 
-Material de estudo e anotações do curso sobre SQL no MySQL Workbench, reunindo a criação da base `db_vendas` e explicações práticas de cada conceito.
+Bem-vindo(a) ao meu repositório de estudos sobre **SQL**! 🚀
+
+Este espaço foi criado para documentar e compartilhar tudo o que estou aprendendo na prática sobre bancos de dados relacionais utilizando o **MySQL Workbench**. Mais do que guardar comandos isolados, cada arquivo desta pasta foi escrito como um guia comentado linha a linha — explicando **o que** cada instrução faz, **por que** ela funciona assim e **quais cuidados** devemos ter no dia a dia da análise de dados.
 
 ## Conteúdo dos Arquivos
 
@@ -14,6 +16,20 @@ Material de estudo e anotações do curso sobre SQL no MySQL Workbench, reunindo
 - `queries/aula_02.sql`: Explicações e exemplos de criação de tabelas, inserção e consulta de dados, ordenação, atualização e exclusão de registros.
 - `queries/aula_03.sql`: Explicações e exemplos de filtros condicionais, operadores lógicos, intervalos, valores nulos, buscas por padrão de texto e desafios práticos.
 - `queries/aula_04.sql`: Explicações e exemplos de funções de agregação e métricas resumidas sobre os dados.
+
+## O que você vai encontrar nesta pasta
+
+```text
+SQL/
+├── README.md              # Guia didático com o resumo do que estou aprendendo
+├── db_vendas.sql          # Base de dados dimensional usada nas práticas
+├── aula_01.sql            # Primeiros passos: banco, tabelas e CRUD básico
+├── aula_02_2.sql          # Exploração de dados, operadores, filtros e desafios
+├── aula_03_2.sql          # Métricas, agregações, agrupamentos e formatação
+└── imagens/               # Recursos visuais do repositório
+    ├── SQL.png
+    └── MySQL_Workbench.jpeg
+```
 
 ## Como Usar Este Material
 
