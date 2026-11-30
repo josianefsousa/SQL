@@ -60,7 +60,7 @@ SELECT * FROM dados_usuarios;
 SELECT nome_conta, seguidores
 FROM dados_usuarios
 ORDER BY seguidores DESC;
-
+Resultado (print): atividades/imagens/lab_1/Tarefa01.png
 
 -- ---------------------------------------------------------------------
 -- Tarefa 2
