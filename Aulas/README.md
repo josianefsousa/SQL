@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="imagens/SQL.png" alt="Ícone SQL" height="110" />
-      
-  <img src="imagens/MySQL_Workbench.jpeg" alt="Ícone MySQL Workbench" height="110" />
-</p>
-
 # Aulas de SQL — Guia de Conceitos, Funções e Atalhos
 
 Esta pasta reúne os scripts comentados das aulas de SQL no **MySQL Workbench**, organizados para consolidar a base teórica e prática da análise de dados com o banco `db_vendas`.
