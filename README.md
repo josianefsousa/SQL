@@ -21,11 +21,14 @@ Este espaço foi criado para documentar e compartilhar tudo o que estou aprenden
 
 ```text
 SQL/
-├── README.md              # Guia didático com o resumo do que estou aprendendo
-├── db_vendas.sql          # Base de dados dimensional usada nas práticas
-├── aula_01.sql            # Primeiros passos: banco, tabelas e CRUD básico
-├── aula_02_2.sql          # Exploração de dados, operadores, filtros e desafios
-├── aula_03_2.sql          # Métricas, agregações, agrupamentos e formatação
+├── README.md              # Guia didático com o resumo do repositório
+├── Aulas/                 # Compilado das aulas de SQL e guia detalhado de estudo
+│   ├── README.md          # Resumo aprofundado de funções, atalhos e conceitos das aulas
+│   ├── aula_01.sql        # Primeiros passos: banco, tabelas e CRUD básico
+│   ├── aula_02.sql        # Exploração de dados, operadores, filtros e desafios
+│   └── aula_03.sql        # Agregações, agrupamentos e formatação
+├── database/              # Scripts de criação e carga da base de dados
+│   └── db_vendas.sql      # Base dimensional usada nas práticas
 └── imagens/               # Recursos visuais do repositório
     ├── SQL.png
     └── MySQL_Workbench.jpeg
