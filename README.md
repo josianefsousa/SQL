@@ -13,9 +13,9 @@ Este espaço foi criado para documentar e compartilhar tudo o que estou aprenden
 ## Conteúdo dos Arquivos
 
 - `database/db_vendas.sql`: Criação do banco `db_vendas` e das tabelas dimensionais e fato para simular cenários reais de vendas.
-- `queries/aula_02.sql`: Explicações e exemplos de criação de tabelas, inserção e consulta de dados, ordenação, atualização e exclusão de registros.
-- `queries/aula_03.sql`: Explicações e exemplos de filtros condicionais, operadores lógicos, intervalos, valores nulos, buscas por padrão de texto e desafios práticos.
-- `queries/aula_04.sql`: Explicações e exemplos de funções de agregação e métricas resumidas sobre os dados.
+- `Aula/aula_01.sql`: Explicações e exemplos de criação de tabelas, inserção e consulta de dados, ordenação, atualização e exclusão de registros.
+- `Aula/aula_02.sql`: Explicações e exemplos de filtros condicionais, operadores lógicos, intervalos, valores nulos, buscas por padrão de texto e desafios práticos.
+- `Aula/aula_03.sql`: Explicações e exemplos de funções de agregação e métricas resumidas sobre os dados.
 
 ## O que você vai encontrar nesta pasta
 
