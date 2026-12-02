@@ -13,25 +13,37 @@ Este espaço foi criado para documentar e compartilhar tudo o que estou aprenden
 ## Conteúdo dos Arquivos
 
 - `database/db_vendas.sql`: Criação do banco `db_vendas` e das tabelas dimensionais e fato para simular cenários reais de vendas.
-- `Aula/aula_01.sql`: Explicações e exemplos de criação de tabelas, inserção e consulta de dados, ordenação, atualização e exclusão de registros.
-- `Aula/aula_02.sql`: Explicações e exemplos de filtros condicionais, operadores lógicos, intervalos, valores nulos, buscas por padrão de texto e desafios práticos.
-- `Aula/aula_03.sql`: Explicações e exemplos de funções de agregação e métricas resumidas sobre os dados.
+- `Aulas/aula_01.sql`: Criação de banco e tabela (`CREATE DATABASE`, `USE`, `SHOW TABLES`, `CREATE TABLE`), restrições (`PRIMARY KEY`, `AUTO_INCREMENT`, `NOT NULL`), operações básicas (`INSERT`, `SELECT`, `WHERE`, `ORDER BY`, `UPDATE`, `DELETE`) e comandos DDL (`ALTER TABLE`, `DROP TABLE`, `DROP DATABASE`).
+- `Aulas/aula_02_03.sql`: Inspeção (`DESCRIBE`, `LIMIT`), *collation* (`@@collation_database`, `ALTER`), apelidos (`AS`), operadores aritméticos e lógicos (`AND`, `OR`, `NOT`, `<>`), filtros (`IN`, `NOT IN`, `BETWEEN`, `IS NULL`, `LIKE`), `COUNT` e exploração inicial do `db_vendas`.
+- `Aulas/aula_04.sql`: Funções de agregação (`COUNT`, `SUM`, `AVG`, `ROUND`, `MAX`, `MIN`, `COUNT(DISTINCT)`), agrupamentos (`GROUP BY`), filtragem pós-agregação (`HAVING` vs. `WHERE`) e formatação (`FORMAT`, `CONCAT`, `REPLACE`, `DATE_FORMAT`).
+- `Aulas/aula_05.sql`: Junções (`INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`), *anti-join* com `IS NULL`, simulação de `FULL OUTER JOIN` com `UNION`, apelidos em tabelas e filtros sobre colunas de tabelas relacionadas.
+- `Aulas/aula_06.sql`: Junções combinadas com agregação e `GROUP BY` em colunas de dimensões, rankings (`ORDER BY` + `LIMIT`), `HAVING`, consultas com 2 a 4 tabelas no *Star Schema* (incluindo `dim_calendario`), `LEFT JOIN` com agregação e tratamento de nulos (`COALESCE`, `IFNULL`).
+- `Aulas/aula_07.sql`: Lógica condicional em consultas com `CASE` (pesquisado, condições compostas com `AND`, `IN`, aninhado e simples no `ORDER BY`), `IF()` e `IFNULL()`.
+- `Aulas/aula_08.sql`: Subconsultas escalares (`WHERE` e `HAVING`), `IN`, subconsultas correlacionadas (`EXISTS` e `NOT EXISTS`), CTEs (`WITH`) encadeadas com função de janela `ROW_NUMBER() OVER`, combinação de rankings com `UNION` e quantificadores `ANY` e `ALL`.
 
-## O que você vai encontrar nesta pasta
+
+## Estrutura do Diretório
 
 ```text
 SQL/
-├── README.md              # Guia didático com o resumo do repositório
-├── Aulas/                 # Compilado das aulas de SQL e guia detalhado de estudo
-│   ├── README.md          # Resumo aprofundado de funções, atalhos e conceitos das aulas
-│   ├── aula_01.sql        # Primeiros passos: banco, tabelas e CRUD básico
-│   ├── aula_02.sql        # Exploração de dados, operadores, filtros e desafios
-│   └── aula_03.sql        # Agregações, agrupamentos e formatação
-├── database/              # Scripts de criação e carga da base de dados
-│   └── db_vendas.sql      # Base dimensional usada nas práticas
-└── imagens/               # Recursos visuais do repositório
-    ├── SQL.png
-    └── MySQL_Workbench.jpeg
+├── README.md                  # Visão geral do repositório e guia de uso
+├── Aulas/                     # Scripts comentados e guia de consulta rápida
+│   ├── README.md              # Compilado de funções, comandos, atalhos e boas práticas
+│   ├── aula_01.sql            # Banco, tabelas, CRUD e DDL (ALTER / DROP)
+│   ├── aula_02_03.sql         # Estrutura, collation, operadores, filtros e LIKE
+│   ├── aula_04.sql            # Agregações, GROUP BY, HAVING e formatação
+│   ├── aula_05.sql            # INNER, LEFT, RIGHT JOIN, anti-join e UNION
+│   ├── aula_06.sql            # JOIN + agregação, Star Schema, COALESCE e IFNULL
+│   ├── aula_07.sql            # CASE, IF e IFNULL
+│   └── aula_08.sql            # Subconsultas, EXISTS, CTE, ROW_NUMBER(), ANY e ALL
+├── atividades/                # Exercícios e práticas complementares
+├── database/                  # Base Compre+ (db_vendas) e documentação (sem alterações)
+│   ├── README.md              # Documentação do modelo dimensional Compre+
+│   ├── db_vendas.sql          # Script de criação e carga do banco
+│   └── logo_compre_mais.png   # Logo da marca Compre+
+└── imagens/                   # Imagens usadas no README principal
+    ├── MySQL_Workbench.jpeg
+    └── SQL.png
 ```
 
 ## Como Usar Este Material
