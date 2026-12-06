@@ -20,6 +20,7 @@ Este espaço foi criado para documentar e compartilhar tudo o que estou aprenden
 - `Aulas/aula_06.sql`: Junções combinadas com agregação e `GROUP BY` em colunas de dimensões, rankings (`ORDER BY` + `LIMIT`), `HAVING`, consultas com 2 a 4 tabelas no *Star Schema* (incluindo `dim_calendario`), `LEFT JOIN` com agregação e tratamento de nulos (`COALESCE`, `IFNULL`).
 - `Aulas/aula_07.sql`: Lógica condicional em consultas com `CASE` (pesquisado, condições compostas com `AND`, `IN`, aninhado e simples no `ORDER BY`), `IF()` e `IFNULL()`.
 - `Aulas/aula_08.sql`: Subconsultas escalares (`WHERE` e `HAVING`), `IN`, subconsultas correlacionadas (`EXISTS` e `NOT EXISTS`), CTEs (`WITH`) encadeadas com função de janela `ROW_NUMBER() OVER`, combinação de rankings com `UNION` e quantificadores `ANY` e `ALL`.
+- `Aulas/aula_09.sql`: Funções de texto (`LOWER`, `UPPER`, `TRIM`, `LEFT`, `RIGHT`, `POSITION`, `SUBSTRING`, `CHAR_LENGTH`), conversão (`CAST`), funções de data (`NOW`, `CURDATE`, `DATEDIFF`, `YEAR`, `MONTH`, `DAY`) e faxina completa de dados (*backup* via `CREATE TABLE AS SELECT`, `SQL_SAFE_UPDATES`, padronização com `UPDATE` + `CASE` + `COLLATE`, separação de código/nome, `ALTER TABLE` com `NOT NULL` e `UNIQUE` e criação do cliente sentinela `-1` para eliminar `NULL`s).
 
 
 ## Estrutura do Diretório
@@ -36,6 +37,7 @@ SQL/
 │   ├── aula_06.sql            # JOIN + agregação, Star Schema, COALESCE e IFNULL
 │   ├── aula_07.sql            # CASE, IF e IFNULL
 │   └── aula_08.sql            # Subconsultas, EXISTS, CTE, ROW_NUMBER(), ANY e ALL
+│   └── aula_09.sql            # Funções de texto/data, CAST e faxina completa dos dados
 ├── atividades/                # Exercícios e práticas complementares
 ├── database/                  # Base Compre+ (db_vendas) e documentação (sem alterações)
 │   ├── README.md              # Documentação do modelo dimensional Compre+
